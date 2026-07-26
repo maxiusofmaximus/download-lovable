@@ -1,0 +1,12 @@
+# Go build artifacts
+download-lovable.exe
+*.exe
+
+# Downloaded site outputs (these are user-generated)
+test-output/
+test-lovable/
+
+# IDE
+.vscode/
+.idea/
+*.swp
